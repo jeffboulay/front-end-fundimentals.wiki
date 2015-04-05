@@ -8,12 +8,13 @@ Text editor - I recommend keeping it simple to start something like [Sublime Tex
 * Terminal or [iTerm](http://iterm2.com/)
 * Browsers for testing (Chrome, Firefox, Safari, Internet Explorer)
 * [NodeJS](https://nodejs.org/download/)
+
 ##Tooling
 Most of the tools that we will need will be done through the terminal
-*NPM
-*Yeoman
-*Grunt
-*Bower
-*Compass
-*Bourbon
-*Neat
+* NPM
+* Yeoman
+* Grunt
+* Bower
+* Compass
+* Bourbon
+* Neat
